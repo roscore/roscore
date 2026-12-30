@@ -26,21 +26,21 @@
 Junhee Won | Full-size humanoid robotics systems engineer  
 ```
 
-I contribute across the full-size humanoid robotics stack, from embedded motor-drive firmware and the real-time Linux/OS layer to deterministic fieldbus, low-level motion control, and robot system integration. My open-source projects explore reusable engineering methods; they are separate from proprietary platform implementations.
+I contribute across the full-size humanoid robotics stack, from embedded motor-drive firmware and the real-time Linux/OS layer to EtherCAT-focused deterministic fieldbus, low-level robot control, and robot system integration. My open-source projects explore reusable engineering methods; they are separate from proprietary platform implementations.
 
 ### Full-size humanoid systems · Engineering scope
 
 | Layer | Engineering work |
 | :--- | :--- |
-| **Embedded firmware** | Motor-drive firmware, interrupt-driven control, encoder feedback, calibration, fault handling and firmware lifecycle. |
+| **Embedded firmware** | Motor-drive firmware, FOC and cascaded servo loops, interrupt-driven control, encoder feedback, calibration and fault handling. |
 | **Kernel & robot OS** | PREEMPT_RT integration, scheduler and interrupt behavior, CPU affinity, timing/jitter analysis, and deployment on embedded compute. |
-| **Deterministic communication** | Distributed clocks, cyclic process data, CAN communication, synchronization, bus diagnostics and recovery. |
-| **Low-level motion control** | FOC, cascaded current/velocity/position control, impedance, linear and rotary actuator integration, trajectory tracking and protection. |
+| **Deterministic communication** | EtherCAT distributed clocks, cyclic process data, synchronization, diagnostics and recovery; CAN / CAN FD as a secondary fieldbus. |
+| **Low-level robot control** | Inverse dynamics, inverse kinematics, robot model predictive control (MPC), impedance and trajectory tracking. |
 | **Robot system architecture** | Hardware abstraction, real-time execution domains, middleware boundaries, state management and end-to-end integration. |
 | **Verification & research** | Timing instrumentation, bench and regression tests, system identification, kinematics, simulation and reproducible analysis. |
 
 <div align="center">
-  <img src="./assets/architecture.svg" width="100%" alt="Full-size humanoid architecture: firmware, kernel and OS, fieldbus, low-level control, system integration, verification" />
+  <img src="./assets/architecture.svg" width="100%" alt="Full-size humanoid architecture: firmware, kernel and OS, EtherCAT-focused fieldbus, low-level robot control, system integration, verification" />
 </div>
 
 ---

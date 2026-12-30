@@ -69,10 +69,10 @@
       <text x="61" y="175" fill="#7dd3fc">PUBLIC PROJECTS</text>
 
       <rect x="192" y="158" width="142" height="26" rx="6" fill="#111c33" stroke="#d3a832" stroke-opacity="0.35"/>  
-      <text x="205" y="175" fill="#c4b5fd">ZMP / LIPM / FOC</text>
+      <text x="205" y="175" fill="#c4b5fd">ZMP / LIPM / MPC</text>
 
       <rect x="344" y="158" width="146" height="26" rx="6" fill="#111c33" stroke="#f5c542" stroke-opacity="0.35"/>  
-      <text x="357" y="175" fill="#67e8f9">CAN-FD · EtherCAT</text>
+      <text x="357" y="175" fill="#67e8f9">EtherCAT · CAN-FD</text>
 
       <rect x="500" y="158" width="136" height="26" rx="6" fill="#111c33" stroke="#34d399" stroke-opacity="0.35"/>  
       <text x="513" y="175" fill="#6ee7b7">RT Linux · Firmware</text>  
