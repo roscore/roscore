@@ -1,0 +1,96 @@
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: profile-contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Generate public contribution SVGs
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - name: Validate SVG assets
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          import re
+          paths = sorted(Path("dist").glob("*"))
+          expected = ["github-contribution-grid-snake-dark.svg", "github-contribution-grid-snake.svg"]
+          assert [p.name for p in paths] == expected
+          for path in paths:
+              assert path.is_file() and not path.is_symlink()
+              text = path.read_text(encoding="utf-8")
+              assert 0 < len(text) < 2_000_000
+              assert not re.search(r"<!DOCTYPE|<!ENTITY|<script|<foreignObject|\bon\w+\s*=|url\(\s*https?:|(?:href|src)\s*=\s*['\"]https?:", text, re.I)
+              assert ET.fromstring(text).tag == "{http://www.w3.org/2000/svg}svg"
+          PY
+      - name: Transfer generated SVG files
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: profile-snake
+          path: dist/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: profile-snake
+          path: ${{ runner.temp }}/profile-snake
+      - name: Publish only validated SVG assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git show-ref --verify --quiet refs/remotes/origin/output; then
+            git switch -c output --track origin/output
+          else
+            git switch --orphan output
+          fi
+          python3 - <<'PY'
+          import os, re
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          src = Path(os.environ["RUNNER_TEMP"])/"profile-snake"
+          expected = ["github-contribution-grid-snake-dark.svg", "github-contribution-grid-snake.svg"]
+          assert sorted(p.name for p in src.iterdir()) == expected
+          for name in expected:
+              p = src/name
+              assert p.is_file() and not p.is_symlink()
+              t = p.read_text(encoding="utf-8")
+              assert 0 < len(t) < 2_000_000
+              assert not re.search(r"<!DOCTYPE|<!ENTITY|<script|<foreignObject|\bon\w+\s*=|url\(\s*https?:|(?:href|src)\s*=\s*['\"]https?:", t, re.I)
+              assert ET.fromstring(t).tag == "{http://www.w3.org/2000/svg}svg"
+              Path(name).write_text(t, encoding="utf-8")
+          PY
+          git add -- github-contribution-grid-snake.svg github-contribution-grid-snake-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore: refresh public contribution animation"
+          git push origin HEAD:output
