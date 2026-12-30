@@ -52,6 +52,22 @@ I contribute across the full-size humanoid robotics stack, from embedded motor-d
 
 ---
 
+### Open-source engineering libraries
+
+| Project | Scope |
+| :--- | :--- |
+| [lipm-workbench](https://github.com/roscore/lipm-workbench) | Exact event-aligned LIPM, ZMP and DCM; reproducible SI traces. |
+| [push-bot-capture](https://github.com/roscore/push-bot-capture) | Analytic capture-point geometry with independent RK4 reference tests. |
+| [urdf-kincheck](https://github.com/roscore/urdf-kincheck) | URDF mimic-chain resolution and reproducible SE(3) forward kinematics. |
+| [can-budget](https://github.com/roscore/can-budget) | CAN / CAN FD and CiA 401/402 profile-aware CANopen traffic budgets. |
+| [actlog-audit](https://github.com/roscore/actlog-audit) | Exact-nanosecond timebase, gap-aware statistics and threshold exposure. |
+| [ecat-interconnect](https://github.com/roscore/ecat-interconnect) | Analytical interconnect sensitivity and local-only board visualization. |
+
+Each project includes Rust source, documented assumptions, independent reference fixtures and reproducible commands. No production or certification claims.
+
+<details>
+<summary><b>Earlier public demos and tools</b></summary>
+
 ### Featured Robotics & Embedded Lab (Rust / WASM · C++)
 
 The browser-based engineering labs are designed for local processing. Simulations and rule-based checks are exploratory tools, not certified diagnostics or a replacement for physical validation.
@@ -80,6 +96,8 @@ The browser-based engineering labs are designed for local processing. Simulation
 </details>
 
 ---
+
+</details>
 
 ### `// Implementation languages & tooling`
 
