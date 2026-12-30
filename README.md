@@ -6,13 +6,13 @@
 
 <div align="center">  
   <a href="https://github.com/roscore">  
-    <img src="https://img.shields.io/badge/Role-Humanoid%20Robot%20Engineer-0ea5e9?style=for-the-badge&labelColor=0f172a" alt="Role" />  
+    <img src="https://img.shields.io/badge/Role-Humanoid%20Robot%20Engineer-2455d6?style=for-the-badge&labelColor=0f172a" alt="Role" />  
   </a>  
   <a href="https://arobot4all.com/">  
-    <img src="https://img.shields.io/badge/Org-AeiROBOT-8b5cf6?style=for-the-badge&labelColor=0f172a" alt="Org" />  
+    <img src="https://img.shields.io/badge/Org-AeiROBOT-d5a72b?style=for-the-badge&labelColor=0f172a" alt="Org" />  
   </a>  
   <a href="https://www.linkedin.com/in/junheewon">  
-    <img src="https://img.shields.io/badge/LinkedIn-in%2Fjunheewon-22d3ee?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f172a" alt="LinkedIn" />  
+    <img src="https://img.shields.io/badge/LinkedIn-in%2Fjunheewon-f5c542?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f172a" alt="LinkedIn" />  
   </a>  
   <a href="https://github.com/roscore?tab=repositories">  
     <img src="https://img.shields.io/badge/Public%20Repos-View-10b981?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="Repos" />  
@@ -23,13 +23,24 @@
 
 ```text  
 > whoami  
-Humanoid Robot Engineer based in Republic of Korea.  
-Specializing in robot control systems, system architecture design, and actuator development.  
-Building real-time distributed robotics frameworks and client-side Rust/WASM labs.  
+Junhee Won | Full-size humanoid robotics systems engineer  
 ```
 
-<div align="center">  
-  <img src="./assets/architecture.svg" width="100%" alt="Hardware to Real-Time Control to Browser Labs Architecture" />  
+I contribute across the full-size humanoid robotics stack, from embedded motor-drive firmware and the real-time Linux/OS layer to deterministic fieldbus, low-level motion control, and robot system integration. My open-source projects explore reusable engineering methods; they are separate from proprietary platform implementations.
+
+### Full-size humanoid systems · Engineering scope
+
+| Layer | Engineering work |
+| :--- | :--- |
+| **Embedded firmware** | Motor-drive firmware, interrupt-driven control, encoder feedback, calibration, fault handling and firmware lifecycle. |
+| **Kernel & robot OS** | PREEMPT_RT integration, scheduler and interrupt behavior, CPU affinity, timing/jitter analysis, and deployment on embedded compute. |
+| **Deterministic communication** | Distributed clocks, cyclic process data, CAN communication, synchronization, bus diagnostics and recovery. |
+| **Low-level motion control** | FOC, cascaded current/velocity/position control, impedance, linear and rotary actuator integration, trajectory tracking and protection. |
+| **Robot system architecture** | Hardware abstraction, real-time execution domains, middleware boundaries, state management and end-to-end integration. |
+| **Verification & research** | Timing instrumentation, bench and regression tests, system identification, kinematics, simulation and reproducible analysis. |
+
+<div align="center">
+  <img src="./assets/architecture.svg" width="100%" alt="Full-size humanoid architecture: firmware, kernel and OS, fieldbus, low-level control, system integration, verification" />
 </div>
 
 ---
@@ -70,7 +81,7 @@ The browser-based engineering labs are designed for local processing. Simulation
 
 ---
 
-### `// Core Stack`
+### `// Implementation languages & tooling`
 
 <div align="center">  
   <img src="https://skillicons.dev/icons?i=rust,wasm,cpp,c,python,ros,matlab,cmake,linux,docker,github&theme=dark" alt="Tech Stack: Rust, WASM, C++, C, Python, ROS, MATLAB, CMake, Linux, Docker, GitHub" />  
@@ -81,7 +92,7 @@ The browser-based engineering labs are designed for local processing. Simulation
 ### `// GitHub Activity`
 
 <div align="center">  
-  <img src="https://streak-stats.demolab.com/?user=roscore&theme=tokyonight&hide_border=true&background=070b14&ring=22d3ee&fire=38bdf8&currStreakLabel=7dd3fc" width="49%" alt="GitHub Streak Stats" />  
+  <img src="https://streak-stats.demolab.com/?user=roscore&theme=tokyonight&hide_border=true&background=070b14&ring=f5c542&fire=38bdf8&currStreakLabel=7dd3fc" width="49%" alt="GitHub Streak Stats" />  
   <img src="https://github-stats-alpha.vercel.app/api?username=roscore&cc=070b14&tc=7dd3fc&ic=a78bfa&bc=1e293b" width="49%" alt="GitHub Stats" />  
 </div>
 
@@ -105,6 +116,6 @@ The browser-based engineering labs are designed for local processing. Simulation
     <img src="https://img.shields.io/badge/LinkedIn-junheewon-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />  
   </a>  
   <a href="https://arobot4all.com/">  
-    <img src="https://img.shields.io/badge/Web-arobot4all.com-0ea5e9?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" />  
+    <img src="https://img.shields.io/badge/Web-arobot4all.com-2455d6?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" />  
   </a>  
 </div>  
