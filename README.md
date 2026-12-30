@@ -6,6 +6,14 @@
 
 <p align="center"><a href="https://roscore.github.io/"><b>Open interactive robotics portfolio ↗</b></a></p>
 
+<div align="center">
+  <img src="./assets/teio.png" alt="Tokai Teio fan illustration" width="150" />
+  <img src="./assets/hoshino.png" alt="Takanashi Hoshino fan illustration" width="150" />
+  <br/>
+  <sub>Tokai Teio · Takanashi Hoshino | Original fan-style artwork</sub>
+</div>
+
+
 <div align="center">  
   <a href="https://github.com/roscore">  
     <img src="https://img.shields.io/badge/Role-Humanoid%20Robot%20Engineer-0ea5e9?style=for-the-badge&labelColor=0f172a" alt="Role" />  
@@ -76,7 +84,7 @@ The browser-based engineering labs are designed for local processing. Simulation
 ### `// GitHub Activity`
 
 <div align="center">  
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=roscore&theme=tokyonight&hide_border=true&background=070b14&ring=22d3ee&fire=38bdf8&currStreakLabel=7dd3fc" width="49%" alt="GitHub Streak Stats" />  
+  <img src="https://streak-stats.demolab.com/?user=roscore&theme=tokyonight&hide_border=true&background=070b14&ring=22d3ee&fire=38bdf8&currStreakLabel=7dd3fc" width="49%" alt="GitHub Streak Stats" />  
   <img src="https://github-stats-alpha.vercel.app/api?username=roscore&cc=070b14&tc=7dd3fc&ic=a78bfa&bc=1e293b" width="49%" alt="GitHub Stats" />  
 </div>
 
