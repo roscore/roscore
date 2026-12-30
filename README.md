@@ -4,9 +4,6 @@
 
 <br/>
 
-<p align="center"><a href="https://roscore.github.io/"><b>Open Interactive Robotics Lab ↗</b> <img src="./assets/hoshino-sleep.png" alt="Sleeping Hoshino mascot (fan art)" width="28" align="middle" /></a></p>
-
-
 <div align="center">  
   <a href="https://github.com/roscore">  
     <img src="https://img.shields.io/badge/Role-Humanoid%20Robot%20Engineer-0ea5e9?style=for-the-badge&labelColor=0f172a" alt="Role" />  
@@ -37,7 +34,14 @@ Building real-time distributed robotics frameworks and client-side Rust/WASM lab
 
 ---
 
-### <img src="./assets/teio-guide.png" width="30" alt="Teio mascot (fan art)" align="middle" /> Featured Robotics & Embedded Lab (Rust / WASM · C++)
+### <img src="./assets/teio-guide.png" width="28" alt="Teio mascot (fan art)" align="middle" /> Selected Research
+
+- **Won, J.**, Kang, G., Jee, S., Ahn, M., & Han, J. (2024). [Design and Development of the Linear Actuator for Enhanced Agility in Humanoid Robot](https://doi.org/10.1109/UR61395.2024.10597459). *IEEE International Conference on Ubiquitous Robots (UR)*, 648–654.
+- Kang, G., **Won, J.**, Ahn, M., & Han, J. (2023). [The Development of the Linear Actuator with the Series Elastic System for Robot Linkage Mechanisms](https://doi.org/10.1109/UR57808.2023.10202277). *IEEE International Conference on Ubiquitous Robots (UR)*, 764–770.
+
+---
+
+### Featured Robotics & Embedded Lab (Rust / WASM · C++)
 
 The browser-based engineering labs are designed for local processing. Simulations and rule-based checks are exploratory tools, not certified diagnostics or a replacement for physical validation.
 
@@ -91,7 +95,7 @@ The browser-based engineering labs are designed for local processing. Simulation
 
 ---
 
-### `// Connect`
+### <img src="./assets/hoshino-sleep.png" width="25" alt="Sleeping Hoshino mascot (fan art)" align="middle" /> Connect
 
 <div align="center">  
   <a href="https://github.com/roscore">  
