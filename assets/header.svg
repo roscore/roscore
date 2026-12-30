@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-label="roscore — Humanoid Robot Engineer Terminal Banner">  
+  <defs>  
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">  
+      <stop offset="0%" stop-color="#070b14"/>  
+      <stop offset="55%" stop-color="#0c1324"/>  
+      <stop offset="100%" stop-color="#09101d"/>  
+    </linearGradient>  
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">  
+      <stop offset="0%" stop-color="#38bdf8"/>  
+      <stop offset="50%" stop-color="#22d3ee"/>  
+      <stop offset="100%" stop-color="#a78bfa"/>  
+    </linearGradient>  
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">  
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.1"/>  
+      <stop offset="40%" stop-color="#38bdf8" stop-opacity="0.9"/>  
+      <stop offset="75%" stop-color="#a78bfa" stop-opacity="0.8"/>  
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.1"/>  
+    </linearGradient>  
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">  
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.55"/>  
+    </pattern>  
+    <clipPath id="cardClip">  
+      <rect x="0" y="0" width="960" height="220" rx="14"/>  
+    </clipPath>  
+  </defs>
+
+  <g clip-path="url(#cardClip)">  
+    <rect width="960" height="220" fill="url(#bg)"/>  
+    <rect width="960" height="220" fill="url(#grid)"/>
+
+    <!-- Subtle corner HUD accents -->  
+    <path d="M18 42 V18 H42" fill="none" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.75"/>  
+    <path d="M918 18 H942 V42" fill="none" stroke="#a78bfa" stroke-width="2" stroke-opacity="0.75"/>  
+    <path d="M18 178 V202 H42" fill="none" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.75"/>  
+    <path d="M918 202 H942 V178" fill="none" stroke="#a78bfa" stroke-width="2" stroke-opacity="0.75"/>
+
+    <!-- Top status bar -->  
+    <circle cx="48" cy="40" r="4.5" fill="#f43f5e"/>  
+    <circle cx="64" cy="40" r="4.5" fill="#f59e0b"/>  
+    <circle cx="80" cy="40" r="4.5" fill="#10b981"/>  
+    <text x="100" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#64748b">  
+      roscore@humanoid-kr:~$ ./boot --mode=realtime --lang=rust,cpp  
+    </text>
+
+    <!-- Status pill -->  
+    <rect x="772" y="27" width="144" height="24" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.45"/>  
+    <circle cx="788" cy="39" r="3.5" fill="#10b981">  
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>  
+    </circle>  
+    <text x="799" y="43" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94a3b8">  
+      PROFILE · KST  
+    </text>
+
+    <!-- Main title -->  
+    <text x="48" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="44" font-weight="700" fill="url(#accent)" letter-spacing="-1">  
+      @roscore  
+    </text>  
+    <rect x="278" y="72" width="12" height="36" fill="#22d3ee">  
+      <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>  
+    </rect>
+
+    <text x="48" y="138" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="500" fill="#e2e8f0">  
+      Humanoid Robotics · Real-Time Control · Actuators  
+    </text>
+
+    <!-- Telemetry chips -->  
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">  
+      <rect x="48" y="158" width="134" height="26" rx="6" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.35"/>  
+      <text x="61" y="175" fill="#7dd3fc">PUBLIC PROJECTS</text>
+
+      <rect x="192" y="158" width="142" height="26" rx="6" fill="#111c33" stroke="#a78bfa" stroke-opacity="0.35"/>  
+      <text x="205" y="175" fill="#c4b5fd">ZMP / LIPM / FOC</text>
+
+      <rect x="344" y="158" width="146" height="26" rx="6" fill="#111c33" stroke="#22d3ee" stroke-opacity="0.35"/>  
+      <text x="357" y="175" fill="#67e8f9">CAN-FD · EtherCAT</text>
+
+      <rect x="500" y="158" width="136" height="26" rx="6" fill="#111c33" stroke="#34d399" stroke-opacity="0.35"/>  
+      <text x="513" y="175" fill="#6ee7b7">WASM · WebGL2</text>  
+    </g>
+
+    <!-- Right-side mini oscilloscope waveform -->  
+    <g transform="translate(676, 68)">  
+      <rect x="0" y="0" width="240" height="114" rx="10" fill="#060a12" fill-opacity="0.82" stroke="#1e293b"/>  
+      <text x="12" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#475569">  
+        DEMO: ZMP / TORQUE SIGNALS  
+      </text>  
+      <line x1="10" y1="62" x2="230" y2="62" stroke="#1e293b" stroke-dasharray="3 3"/>  
+      <path d="M 10 62 Q 30 30, 50 62 T 90 62 T 130 62 T 170 62 T 210 62 T 230 56"  
+            fill="none" stroke="url(#waveGrad)" stroke-width="2.2" stroke-linecap="round">  
+        <animate attributeName="d"  
+          values="M 10 62 Q 30 30, 50 62 T 90 62 T 130 62 T 170 62 T 210 62 T 230 56;  
+                  M 10 62 Q 30 88, 50 62 T 90 62 T 130 62 T 170 62 T 210 62 T 230 68;  
+                  M 10 62 Q 30 30, 50 62 T 90 62 T 130 62 T 170 62 T 210 62 T 230 56"  
+          dur="4s" repeatCount="indefinite"/>  
+      </path>  
+      <path d="M 10 70 Q 38 48, 66 70 T 122 70 T 178 70 T 230 64"  
+            fill="none" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.3" stroke-dasharray="4 2"/>  
+      <text x="12" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#64748b">  
+        LOC: KR  ·  FOCUS: HUMANOID STACK  
+      </text>  
+    </g>
+
+    <!-- Bottom glowing border line -->  
+    <rect x="0" y="217" width="960" height="3" fill="url(#accent)" opacity="0.85"/>  
+    <rect x="0.5" y="0.5" width="959" height="219" rx="14" fill="none" stroke="#1e293b"/>  
+  </g>  
+</svg>  
