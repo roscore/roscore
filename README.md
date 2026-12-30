@@ -4,14 +4,7 @@
 
 <br/>
 
-<p align="center"><a href="https://roscore.github.io/"><b>Open interactive robotics portfolio ↗</b></a></p>
-
-<div align="center">
-  <img src="./assets/teio.png" alt="Tokai Teio fan illustration" width="150" />
-  <img src="./assets/hoshino.png" alt="Takanashi Hoshino fan illustration" width="150" />
-  <br/>
-  <sub>Tokai Teio · Takanashi Hoshino | Original fan-style artwork</sub>
-</div>
+<p align="center"><a href="https://roscore.github.io/"><b>Open Interactive Robotics Lab ↗</b> <img src="./assets/hoshino-sleep.png" alt="Sleeping Hoshino mascot (fan art)" width="28" align="middle" /></a></p>
 
 
 <div align="center">  
@@ -44,7 +37,7 @@ Building real-time distributed robotics frameworks and client-side Rust/WASM lab
 
 ---
 
-### `// Featured Robotics & Embedded Lab (Rust / WASM · C++)`
+### <img src="./assets/teio-guide.png" width="30" alt="Teio mascot (fan art)" align="middle" /> Featured Robotics & Embedded Lab (Rust / WASM · C++)
 
 The browser-based engineering labs are designed for local processing. Simulations and rule-based checks are exploratory tools, not certified diagnostics or a replacement for physical validation.
 
