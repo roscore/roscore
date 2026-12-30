@@ -4,6 +4,8 @@
 
 <br/>
 
+<p align="center"><a href="https://roscore.github.io/"><b>Open interactive robotics portfolio ↗</b></a></p>
+
 <div align="center">  
   <a href="https://github.com/roscore">  
     <img src="https://img.shields.io/badge/Role-Humanoid%20Robot%20Engineer-0ea5e9?style=for-the-badge&labelColor=0f172a" alt="Role" />  
@@ -78,15 +80,13 @@ The browser-based engineering labs are designed for local processing. Simulation
   <img src="https://github-stats-alpha.vercel.app/api?username=roscore&cc=070b14&tc=7dd3fc&ic=a78bfa&bc=1e293b" width="49%" alt="GitHub Stats" />  
 </div>
 
-<!-- Uncomment after `.github/workflows/snake.yml` runs once on GitHub Actions:  
 <div align="center">  
   <picture>  
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/roscore/roscore/output/github-contribution-grid-snake-dark.svg" />  
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roscore/roscore/output/github-contribution-grid-snake.svg" />  
     <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/roscore/roscore/output/github-contribution-grid-snake-dark.svg" />  
   </picture>  
-</div>  
--->
+</div>
 
 ---
 
