@@ -47,6 +47,8 @@ I contribute across the full-size humanoid robotics stack, from embedded motor-d
 
 ### <img src="./assets/teio-guide.png" width="28" alt="Teio mascot (fan art)" align="middle" /> Selected Research
 
+[Google Scholar](https://scholar.google.com/citations?user=8DKeQTAAAAAJ)
+
 - **Won, J.**, Kang, G., Jee, S., Ahn, M., & Han, J. (2024). [Design and Development of the Linear Actuator for Enhanced Agility in Humanoid Robot](https://doi.org/10.1109/UR61395.2024.10597459). *IEEE International Conference on Ubiquitous Robots (UR)*, 648–654.
 - Kang, G., **Won, J.**, Ahn, M., & Han, J. (2023). [The Development of the Linear Actuator with the Series Elastic System for Robot Linkage Mechanisms](https://doi.org/10.1109/UR57808.2023.10202277). *IEEE International Conference on Ubiquitous Robots (UR)*, 764–770.
 - **Patent:** [Regenerative braking method of linear actuator for robots](https://patents.google.com/patent/KR102816041B1/ko) — KR 10-2816041 · Co-inventor · AeiROBOT (assignee) · Granted 2025.
